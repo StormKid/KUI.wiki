@@ -1,1 +1,1 @@
-# (Welcome to the KUI wiki!)[http://www.kui-document.cn]
+# [Welcome to the KUI wiki!](http://www.kui-document.cn)
